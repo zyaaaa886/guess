@@ -1,3 +1,39 @@
+setTextbox:on;
 bgm:s_Title.mp3;
 unlockBgm:s_Title.mp3;
-changeBg: 选择背景图片;
+changeBg:jiansfang.jpg -next;
+setAnimation:enter-from-left;
+changeFigure:beidui.png -next;
+唐人:好久没来锻炼了|必须给你展示一手 -success.mp3;
+changeFigure:none;
+changeBg:举重.jpg -next;
+unlockCg:举重.jpg;
+唐人:看到哥的实力没有;
+unlockCg:举重.jpg;
+setTextbox:on;
+我:哇塞，唐人哥哥好帅（鼓掌);
+setTextbox:hide;
+intro:练完了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:jiansfang.jpg;
+changeFigure:tangyihaozhanli.png;
+唐人:走吧，我们去吃饭;
+setTextbox:on;
+changeFigure:weixiao.png;
+changeFigure:beidui.png;
+setTextbox:hide;
+intro:你们从健身房出来了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:街道.jpg;
+changeFigure:tangyihaozhanli.png -next;
+唐人:我们先去哪;
+setTextbox:on;
+choose:直接去找饭店:选择场景文件|去附近大超市逛逛:选择场景文件;

@@ -50,6 +50,7 @@ setTextbox:on;
 唐人:没胖，真比以前瘦了|对了，我最近在锻炼，你要去吗 -success.mp3;
 我:（点头） -success.mp3;
 changeFigure:weixiao.png -next;
+setTextbox:hide;
 intro:你和唐人来到了健身房
   -fontSize=medium
   -backgroundColor=rgba(0, 0, 0, 1)
