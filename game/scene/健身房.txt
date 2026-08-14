@@ -1,17 +1,17 @@
-setTextbox:on;
 bgm:s_Title.mp3;
 unlockBgm:s_Title.mp3;
 changeBg:jiansfang.jpg -next;
 setAnimation:enter-from-left;
 changeFigure:beidui.png -next;
-唐人:好久没来锻炼了|必须给你展示一手 -success.mp3;
-changeFigure:none;
-changeBg:举重.jpg -next;
-unlockCg:举重.jpg;
-唐人:看到哥的实力没有;
-unlockCg:举重.jpg;
+唐人:好久没来锻炼了|必须给你展示一手 -yuyin.wav;
 setTextbox:on;
-我:哇塞，唐人哥哥好帅（鼓掌);
+changeFigure:none;
+changeBg:juzhong.jpg -next;
+unlockCg:juzhong.jpg;
+唐人:看到哥的实力没有 -success.mp3;
+unlockCg:juzhong.jpg;
+setTextbox:on;
+我:哇塞，唐人哥哥好帅（鼓掌) -success.mp3;
 setTextbox:hide;
 intro:练完了
   -fontSize=medium
@@ -21,7 +21,7 @@ intro:练完了
   -delayTime=1500;
 changeBg:jiansfang.jpg;
 changeFigure:tangyihaozhanli.png;
-唐人:走吧，我们去吃饭;
+唐人:走吧，我们去吃饭 -yuyin.wav;
 setTextbox:on;
 changeFigure:weixiao.png;
 changeFigure:beidui.png;
@@ -32,7 +32,7 @@ intro:你们从健身房出来了
   -fontColor=rgba(255, 255, 255, 1)
   -animation=fadeIn
   -delayTime=1500;
-changeBg:街道.jpg;
+changeBg:jiedao.jpg;
 changeFigure:tangyihaozhanli.png -next;
 唐人:我们先去哪;
 setTextbox:on;

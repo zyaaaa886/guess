@@ -19,15 +19,15 @@ intro:是的，你是个大穷鬼，一毛钱也没有
   -delayTime=1500;
 我:算了，还是去找唐人吧;
 setTextbox:hide;
-changeBg:街道.jpg;
+changeBg:jiedao.jpg;
 changeFigure:tangyihaozhanli.png -next;
 唐人:你来啦;
 setTextbox:on;
-我:我没钱了，给我买瓶水呗;
+我:我没钱了，给我买瓶水呗 -success.mp3;
 changeFigure:nashouji.png -next;
-唐人:哈哈哈，你咋这么穷了;
-我:**;
-唐人:行了行了，我们今天去健身房吧|最近在健身喔;
+唐人:哈哈哈，你咋这么穷了 -success.mp3;
+我:** -success.mp3;
+唐人:行了行了，我们今天去健身房吧|最近在健身喔 -success.mp3;
 changeFigure:beidui.png;
 setTextbox:hide;
 intro:你和唐人去了健身房

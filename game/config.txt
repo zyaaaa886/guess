@@ -1,5 +1,5 @@
 Game_name:新的游戏;
 Game_key:259ad31b34614e6;
-Title_img:WebGAL_New_Enter_Image.webp;
+Title_img:cover.jpg;
 Title_bgm:s_Title.mp3;
 Textbox_theme:imss;

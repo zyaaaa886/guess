@@ -39,7 +39,7 @@ setAnimation:enter-from-left -next;
 setTextbox:hide;
 choose:去买瓶水:买水.txt|直接找唐人:label_1;
 label:label_1;
-changeBg:街道.jpg -next;
+changeBg:jiedao.jpg -next;
 changeFigure:tangyihaozhanli.png -next;
 setAnimation:enter -next;
 唐人:你终于来了，好久不见 -success.mp3;
