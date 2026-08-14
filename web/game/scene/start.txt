@@ -1,0 +1,19 @@
+; 初始场景，以及特效演示
+bgm:s_Title.mp3;
+unlockBgm:s_Title.mp3 -name=雲を追いかけて;
+intro:你好
+  |欢迎来到唐人的世界
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:jia.webp -next;
+unlockCg:jia.webp -name=良夜; // 解锁CG并赋予名称
+changeFigure: -left -next;
+setAnimation:enter-from-left -target=fig-left -next;
+我:在家好无聊啊 -yuyin.wav -fontSize=small;
+; 模版修改演示
+我:对了，唐人今天叫我出去玩 -yuyin.wav -fontSize=large;
+setTextbox:hide;
+choose:给唐人发消息:start_发消息.txt|去客厅看看:start_客厅.txt;

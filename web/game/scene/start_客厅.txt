@@ -1,0 +1,18 @@
+; 初始场景，以及特效演示
+bgm:s_Title.mp3;
+unlockBgm:s_Title.mp3 -name=雲を追いかけて;
+changeBg:jiaguodao.jpg.jpg -next;
+unlockCg:jia.webp -name=良夜; // 解锁CG并赋予名称
+changeFigure:none -left -next;
+setAnimation:enter-from-left -target=fig-left -next;
+; 模版修改演示
+setTextbox:hide;
+changeFigure:none;
+intro:实则，客厅什么也没有
+  |所以你还是打了唐人的电话
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeScene:start_发消息.txt;

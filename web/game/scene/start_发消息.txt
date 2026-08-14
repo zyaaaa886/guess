@@ -1,0 +1,59 @@
+setTextbox:on;
+; 初始场景，以及特效演示
+bgm:s_Title.mp3;
+unlockBgm:s_Title.mp3 -name=雲を追いかけて;
+intro:你给唐人打去了电话
+  |叮叮叮
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:jia.webp -next;
+unlockCg:jia.webp -name=良夜; // 解锁CG并赋予名称
+我:唐人，多久去玩啊 -success.mp3;
+; 模版修改演示
+唐人:你坐车来祁阳，我发位置给你 -success.mp3 -fontSize=medium;
+我:行吧，我现在就出发了;
+intro:收拾了一会，你就去坐车了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+setTextbox:hide;
+changeBg:cheshang.jpg;
+changeFigure:none -next;
+setAnimation:enter-from-left;
+intro:唐人发来了定位
+  |你到地方下了车
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:xiache.jpg;
+changeFigure: -next;
+setAnimation:enter-from-left -next;
+我:定位就是在这里，唐人应该在附近等着;
+setTextbox:hide;
+choose:去买瓶水:买水.txt|直接找唐人:label_1;
+label:label_1;
+changeBg:街道.jpg -next;
+changeFigure:tangyihaozhanli.png -next;
+setAnimation:enter -next;
+唐人:你终于来了，好久不见 -success.mp3;
+setTextbox:on;
+我:诶哟，这不唐人吗 -success.mp3;
+（内心）:我Chovy，唐人好像变了样 -success.mp3;
+我:多久不见，你看起来都不一样了 -success.mp3;
+唐人:没胖，真比以前瘦了|对了，我最近在锻炼，你要去吗 -success.mp3;
+我:（点头） -success.mp3;
+changeFigure:weixiao.png -next;
+intro:你和唐人来到了健身房
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeScene:健身房.txt;
