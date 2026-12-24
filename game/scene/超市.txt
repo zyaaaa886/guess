@@ -1,0 +1,101 @@
+setTextbox:on;
+bgm:s_Title.mp3;
+changeBg:cheshang.jpg -next;
+我:似曾相识的车;
+唐人:快到了;
+changeBg:xintaindi.jpg -next;
+changeFigure:tangyihaozhanli.png -next;
+唐人:走吧，我们去逛逛;
+changeFigure:weixiao.png;
+changeBg:xingtdineibu.jpg -next;
+changeFigure:beidui.png;
+？？？:哎呀 -success.mp3;
+intro:唐人被人撞了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeFigure:jingxia.png -next;
+唐人:雅美罗~~ -success.mp3;
+changeFigure:jiangdongl.png -next;
+男神:我不是故意的 -yuyin.wav;
+男神:我去，原来是唐人啊，那没事了 -success.mp3;
+changeFigure:jingxia_001.png -next;
+唐人:cnm，走路不长眼睛;
+changeFigure:jiangdongl.png -next;
+男神:耶嘿，信不信我弄你;
+我:好久不见，男神|你怎么也在这里玩;
+男神:今天来找妹妹的（笑）;
+男神:不说了，我先走了;
+changeFigure:tangyihaozhanli.png -next;
+唐人:这老东良，我真服了;
+changeFigure:beidui.png -next;
+唐人:等我练成了，给他打爆;
+changeFigure:选择立绘文件;
+setTextbox:hide;
+changeBg:nailongxiao.jpg;
+unlockCg:nailongxiao.jpg;
+intro:你们逛了很久
+  |累了，就出来了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+setTextbox:on;
+changeBg:xintaindi.jpg -next;
+pixiPerform:rain;
+唐人:我去，下雨了 -success.mp3;
+我:我们去躲雨吧 -success.mp3;
+playVideo:50a7dd6300748f1a06a5554f9c3667cd.mp4;
+changeBg:wuyan.jpg -next;
+changeFigure:tangyihaozhanli.png -left13 -next;
+唐人:我去买点东西;
+changeFigure:none -left13 -next;
+changeFigure:haungyi.png -next;
+唐人:嘿嘿嘿，其实我有伞 -success.mp3;
+intro:唐人打着伞离开了
+  |但是雨很大，你只能等在原地，或许雨会停。。。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeFigure:none -next;
+playVideo:5c8397beb71e0e82042d5b69c391d598.mp4;
+我:不是，这么久了唐人还没回来？ -success.mp3;
+我:（这雨都快没了，我得去找找）;
+changeBg:malubian.jpg -next;
+intro:这时你看到马路对面好像有人围着
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+我:我得去看看;
+setTextbox:hide;
+changeBg:weizhe.jpg;
+changeBg:dayun.png -next;
+changeFigure:dead.png -next;
+setTextbox:on;
+我:唐人，你没事吧;
+changeFigure:dead2.png -next;
+唐人:好好保重（恶~~~~~）;
+intro:唐人离开了你
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeFigure:none;
+changeBg: 选择背景图片;
+setTextbox:hide;
+playVideo:fe298cf610fb8ed33e7a7546d7d5a12f.mp4;
+intro:不过，一段闪电劈中了你
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeScene:回到高中.txt;

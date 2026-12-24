@@ -23,8 +23,6 @@ intro:收拾了一会，你就去坐车了
   -delayTime=1500;
 setTextbox:hide;
 changeBg:cheshang.jpg;
-changeFigure:none -next;
-setAnimation:enter-from-left;
 intro:唐人发来了定位
   |你到地方下了车
   -fontSize=medium
@@ -32,11 +30,9 @@ intro:唐人发来了定位
   -fontColor=rgba(255, 255, 255, 1)
   -animation=fadeIn
   -delayTime=1500;
-changeBg:xiache.jpg;
-changeFigure: -next;
-setAnimation:enter-from-left -next;
+changeBg:xiache.jpg -next;
 我:定位就是在这里，唐人应该在附近等着;
-setTextbox:hide;
+setTextbox:on;
 choose:去买瓶水:买水.txt|直接找唐人:label_1;
 label:label_1;
 changeBg:jiedao.jpg -next;

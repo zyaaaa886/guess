@@ -1,0 +1,41 @@
+bgm:s_Title.mp3;
+changeBg:fandian.jpg -next;
+唐人:这饭店就看着不错 -yuyin.wav;
+我:饿死了，快去吃饭吧 -success.mp3;
+changeFigure:beidui.png -next;
+唐人:走吧，我请客 -success.mp3;
+setTextbox:hide;
+intro:你们吃完了饭
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeFigure:tangyihaozhanli.png -next;
+唐人:走吧，我们去新天地 -success.mp3;
+setTextbox:on;
+？？？:我去，这不是唐人吗！！！ -success.mp3; -sayPlaceHolder;
+我:（转头） -success.mp3;
+changeFigure:huizi.png -next;
+辉子:好久不见啊 -success.mp3;
+changeFigure:tangyihaozhanli.png -next;
+唐人:我们去新天地玩，你要去吗 -success.mp3;
+我:我们刚吃完饭呢 -success.mp3;
+changeFigure:huizi.png -next;
+辉子:算了吧，我一会还要回去看剧呢|我最爱的百合新番更新了（桀桀桀） -success.mp3;
+我:依旧是二次元追剧狂魔（苦笑） -success.mp3;
+pixiPerform:cherryBlossoms;
+changeFigure:选择立绘文件 -next;
+changeBg:huizidatouzhao.jpg;
+changeBg:fandian.jpg;
+pixiInit;
+changeFigure:beidui.png -next;
+唐人:行，我们先走了;
+changeFigure:选择立绘文件;
+intro:和辉子道别后，你们坐公交去了新天地
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeScene:超市.txt;

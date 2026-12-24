@@ -1,0 +1,3 @@
+setTextbox:on;
+bgm:s_Title.mp3;
+changeBg: 选择背景图片;

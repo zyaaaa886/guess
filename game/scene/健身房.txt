@@ -7,7 +7,6 @@ changeFigure:beidui.png -next;
 setTextbox:on;
 changeFigure:none;
 changeBg:juzhong.jpg -next;
-unlockCg:juzhong.jpg;
 唐人:看到哥的实力没有 -success.mp3;
 unlockCg:juzhong.jpg;
 setTextbox:on;
@@ -19,8 +18,8 @@ intro:练完了
   -fontColor=rgba(255, 255, 255, 1)
   -animation=fadeIn
   -delayTime=1500;
-changeBg:jiansfang.jpg;
-changeFigure:tangyihaozhanli.png;
+changeBg:jiansfang.jpg -next;
+changeFigure:tangyihaozhanli.png -next;
 唐人:走吧，我们去吃饭 -yuyin.wav;
 setTextbox:on;
 changeFigure:weixiao.png;
@@ -36,4 +35,5 @@ changeBg:jiedao.jpg;
 changeFigure:tangyihaozhanli.png -next;
 唐人:我们先去哪;
 setTextbox:on;
-choose:直接去找饭店:选择场景文件|去附近大超市逛逛:选择场景文件;
+changeFigure:选择立绘文件;
+choose:直接去找饭店:饭店.txt|去附近大超市逛逛:超市.txt;

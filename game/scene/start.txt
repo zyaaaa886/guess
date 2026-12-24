@@ -12,7 +12,7 @@ changeBg:jia.webp -next;
 unlockCg:jia.webp -name=良夜; // 解锁CG并赋予名称
 changeFigure: -left -next;
 setAnimation:enter-from-left -target=fig-left -next;
-我:在家好无聊啊 -yuyin.wav -fontSize=small;
+我:在家好无聊啊 -yuyin.wav;
 ; 模版修改演示
 我:对了，唐人今天叫我出去玩 -yuyin.wav -fontSize=large;
 setTextbox:hide;
